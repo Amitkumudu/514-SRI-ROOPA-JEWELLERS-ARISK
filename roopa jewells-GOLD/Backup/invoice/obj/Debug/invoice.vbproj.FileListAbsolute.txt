@@ -1,0 +1,7 @@
+D:\Invoice GST\Ganesh\invoice\roopa jewells\Backup\invoice\obj\Debug\invoice.vbprojResolveAssemblyReference.cache
+D:\Invoice GST\Ganesh\invoice\roopa jewells\Backup\invoice\obj\Debug\invoice.Form1.resources
+D:\Invoice GST\Ganesh\invoice\roopa jewells\Backup\invoice\obj\Debug\invoice.Resources.resources
+D:\Invoice GST\Ganesh\invoice\roopa jewells\Backup\invoice\obj\Debug\invoice.vbproj.GenerateResource.Cache
+D:\Invoice GST\Ganesh\invoice\roopa jewells\Backup\invoice\obj\Debug\invoice.exe
+D:\Invoice GST\Ganesh\invoice\roopa jewells\Backup\invoice\obj\Debug\invoice.xml
+D:\Invoice GST\Ganesh\invoice\roopa jewells\Backup\invoice\obj\Debug\invoice.pdb
